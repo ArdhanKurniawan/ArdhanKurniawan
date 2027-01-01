@@ -17,6 +17,7 @@ I'm a web developer based in Indonesia, working on e-commerce applications while
 | --- | --- | --- |
 | [Courier Route Planner](https://github.com/ArdhanKurniawan/courier-route-planner) | Delivery route planning and comparison of Nearest Neighbor with Hybrid NN + 2-Opt. | Next.js, TypeScript, TiDB |
 | [Burjo Tama](https://github.com/ArdhanKurniawan/burjo-tama) | Academic sales and expense management system for a small food business. | Laravel, PHP, MySQL |
+| [Memory Match – Periodic Elements](https://github.com/ArdhanKurniawan/game-table-periodic-sederhana) | Educational browser-based memory game for practicing chemical elements, with scoring and rule-based adaptive difficulty. | HTML, CSS, JavaScript |
 | [Distributed Systems Practicum](https://github.com/ArdhanKurniawan/sistem-terdistribusi-usm) | FastAPI gateway with independent user, product, and order services communicating over HTTP. | Python, FastAPI, REST API |
 | [IoT Monitoring System](https://github.com/ArdhanKurniawan/TA-IoT-USM) | Academic ESP8266 temperature and humidity monitoring prototype with MQTT-based LED control. | ESP8266, Arduino, MQTT |
 
